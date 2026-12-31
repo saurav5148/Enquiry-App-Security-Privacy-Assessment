@@ -1,0 +1,44 @@
+﻿
+app.py:43:        conn.execute("""
+app.py:53:        columns = {row[1] for row in 
+conn.execute("PRAGMA table_info(enquiries)")}
+app.py:55:            conn.execute("ALTER TABLE 
+enquiries ADD COLUMN withdrawal_hash TEXT")
+app.py:59:def send_sms(phone, message, api_key):
+app.py:71:def check_csrf():
+app.py:79:def rate_allowed(scope, limit):
+app.py:107:        conn.execute(
+app.py:143:@app.route("/")
+app.py:186:@app.route("/enquire", methods=["POST"])
+app.py:188:    check_csrf()
+app.py:190:    if not rate_allowed("enquiry", 
+RATE_LIMIT):
+app.py:215:        conn.execute("""
+app.py:223:    app.logger.info("New enquiry 
+recorded")
+app.py:225:    send_sms(
+app.py:235:@app.route("/thanks")
+app.py:248:@app.route("/withdraw", methods=["GET", 
+"POST"])
+app.py:251:        check_csrf()
+app.py:252:        if not rate_allowed("withdraw", 
+5):
+app.py:259:            result = conn.execute(
+app.py:276:@app.route("/admin/login", 
+methods=["GET", "POST"])
+app.py:279:        check_csrf()
+app.py:281:        if not rate_allowed("login", 5):
+app.py:310:@app.route("/admin/enquiries")
+app.py:311:@admin_required
+app.py:316:        rows = conn.execute("""
+app.py:354:@app.route("/admin/delete/<int:record_id>"
+, methods=["POST"])
+app.py:355:@admin_required
+app.py:357:    check_csrf()
+app.py:360:        conn.execute(
+app.py:369:@app.route("/admin/logout", 
+methods=["POST"])
+app.py:370:@admin_required
+app.py:372:    check_csrf()
+
+

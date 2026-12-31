@@ -1,0 +1,23 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.2, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Saurav\AppData\Local\Python\pythoncore-3.14-64\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Saurav\Desktop\Sprint_2_Security_Verification
+collecting ... collected 15 items
+
+test_security.py::test_normal_enquiry PASSED                             [  6%]
+test_security.py::test_sql_apostrophe PASSED                             [ 13%]
+test_security.py::test_secrets_configuration PASSED                      [ 20%]
+test_security.py::test_html_escaping PASSED                              [ 26%]
+test_security.py::test_rate_limiting PASSED                              [ 33%]
+test_security.py::test_old_admin_key_rejected PASSED                     [ 40%]
+test_security.py::test_admin_login PASSED                                [ 46%]
+test_security.py::test_consent_required PASSED                           [ 53%]
+test_security.py::test_privacy_notice PASSED                             [ 60%]
+test_security.py::test_csrf_protection PASSED                            [ 66%]
+test_security.py::test_phone_validation PASSED                           [ 73%]
+test_security.py::test_personal_data_logging PASSED                      [ 80%]
+test_security.py::test_data_retention PASSED                             [ 86%]
+test_security.py::test_record_deletion PASSED                            [ 93%]
+test_security.py::test_admin_search_quotes PASSED                        [100%]
+
+============================= 15 passed in 1.06s ==============================
